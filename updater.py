@@ -22,6 +22,7 @@ def check_stream(url):
         headers = {'User-Agent': 'VLC/3.0.18 LibVLC/3.0.18'}
         with requests.get(url, headers=headers, timeout=TIMEOUT, stream=True) as r:
             if r.status_code in:
+                
                 # İlk baytların gəldiyini yoxlayırıq (donma/boş axın olmasın)
                 chunk = next(r.iter_content(chunk_size=1024), None)
                 return chunk is not None and len(chunk) > 0
