@@ -4,19 +4,19 @@ http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_v8wyCCaLLi3sAY076wCweRg8u1KM
 #EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/0/04/CBC_Sport_TV_loqo.png" group-title="AZERBAYCAN 📡", CBC Sport HD
 http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_KOfZAT4QvCE79Kz0wE9qyox2Lh86p0DnxFgnv7i98dqwTQ8t75reG4meehMLgthHcHmj37RyR4xX
 #EXTINF:0 tvg-logo="https://i.postimg.cc/SshLCQQ9/images-(1).jpg" group-title="AZERBAYCAN 📡",CBC SPORT ᴴᴰ
-https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_I79dndZJSn9UU-4DkvhjJbnjoglyqL7jvlJKYRRaM7O6LYIFo7E2Ybgphqn2xobyuD2tdvYSAL0h
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7LfmZXmD/dman-TV-logo.png" group-title="AZERBAYCAN 📡",IDMAN TV
 http://ru3.hls.gd/ch1536/mono.m3u8?token=gasanov.v2_WpDbd8Ygjk_oAh3-gp8p2XHE_i9i_2BknxXnkNljWuOQ_jHKd9TfDYWjBA-dEUe3P5w9fA0VL0Lx
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2020/07/idmantv.png" group-title="AZERBAYCAN 📡", IDMAN HD
 http://ru3.hls.gd/ch1536/mono.m3u8?token=gasanov.v2_g1k6z5uXgwHQ-rRUOp_u5u-lS8sFLe2opsWwPZmnnsezBfoRx0zixQYcmFkYx7burm8Z8t79A12B
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2020/07/idmantv.png" group-title="AZERBAYCAN 📡", Idman SD
-http://185.32.44.154/idmanaz/index.m3u8
+http://ru3.hls.gd/ch1536/mono.m3u8?token=gasanov.v2_bRIgPqXLluYQddcfyU_v2wYCfHfyT679orQgWRY1wjk-q357Y4Jpyi2VEl3cM2Y5uHRaRMq40Jp3
 #EXTINF: -1 tvg-logo="https://static.g-cdn.app/streams/arb24-hd-az.png" group-title="AZERBAYCAN 📡", ARB 24 HD
 http://ru3.hls.gd/ch1540/mono.m3u8?token=gasanov.v2_CF7A4PRJWKKbeBng21fo2JwQBSCjgPwjxl0fzy7hKpsZX4WYvh7LAuYCD_0NRejGQxvPRuiTNrRm
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/ARB_24_logo2.png" group-title="AZERBAYCAN 📡",ARB 24 SD
 http://ru3.hls.gd/ch1540/mono.m3u8?token=gasanov.v2_wsplRcGIWURewKa2Fl8OicLZYvFFcVFssLdZPdOmyrjZOTq4nEpSpaV2PuVFSHOw3F1KvCuaEFG_
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zXWPz2Jy/logo-arb24.png" group-title="AZERBAYCAN 📡",arb 24 ᴴᴰ
-http://185.32.44.154/arb24/index.m3u8
+http://ru3.hls.gd/ch1540/mono.m3u8?token=gasanov.v2_kwVCX_69opvhwtH30zwgQpp9J_3XDIGMngym50IGTy58le7aoLbJQjnj5Opihw0NbGG2EMKtG248
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/ry97JfJr/In-Shot-20251027-110247292.png" group-title="AZERBAYCAN 📡", APA TV HD
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/35/Apa.az_logo.svg" group-title="AZERBAYCAN 📡", apa tv
@@ -28,7 +28,7 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:0 tvg-id="baku-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/baku-az.png" group-title="AZERBAYCAN 📡",baku TV
 http://ru3.hls.gd/ch1695/mono.m3u8?token=gasanov.v2_3lN1EQsbEvgq29-rz4m_3NQlvQPNwaw2vSypOEEFiYMH7fwbD7YGsU_wkqY8lNW684_hYsQeZK2s
 #EXTINF:0 tvg-logo="https://i.postimg.cc/pXfSw016/hd-logo.png" group-title="AZERBAYCAN 📡",BAKU TV ᴴᴰ
-https://yt.dunyanin-yabancisi.workers.dev/bakutv.m3u8
+http://ru3.hls.gd/ch1695/mono.m3u8?token=gasanov.v2_GdecVMpPe6w7DuBr9e_Qw3Ue3ZOCCcyd3NMWVWh4jWb1YAlsExlNahBeVaJhcnQZ-_XIm9t9BLcg
 #EXTINF: -1 tvg-id="aztv.az" tvg-logo="https://i.imgur.com/vvRXNTp.png" group-title="AZERBAYCAN 📡", AZTV HD
 http://185.32.44.154/aztv/index.m3u8
 #EXTINF: -1 tvg-logo="https://i.imgur.com/vvRXNTp.png" group-title="AZERBAYCAN 📡", AzTV FHD
@@ -40,13 +40,13 @@ http://ru3.hls.gd/ch1535/mono.m3u8?token=gasanov.v2_9XXpNF72ZQXksG-Cyx3q0sUY1CKe
 #EXTINF:-1 tvg-id="IctimaiTV.az" tvg-logo="https://i.imgur.com/HzY4VMo.png" group-title="AZERBAYCAN 📡",Ictimai HD
 http://ru3.hls.gd/ch1535/mono.m3u8?token=gasanov.v2_O_5E2RRjvQA8M5p9YZF2rwp9Dd0joif32UaBhSEIvUTJcAKugqe1OvkbV3cYAcMeexJRV_Mr6Xbx
 #EXTINF:0 tvg-logo="https://i.postimg.cc/K8hBPFdV/1000544521-removebg-preview.png" group-title="AZERBAYCAN 📡",İCTİMAİ TV ᴴᴰ
-http://erlyvideo.izone.az:80/IctimaiHD/index.m3u8
+http://ru3.hls.gd/ch1535/mono.m3u8?token=gasanov.v2_CV8oqUXNLmq3zj27YB7Fe9qDPf2x2dmArpxDLeLHMnR7LX5Ic5FilKh_dcnTpizETpqnKWnw-L0Q
 #EXTINF: -1 tvg-id="realtv.az" tvg-logo="https://i.postimg.cc/KcNLCBD5/Real-TV-Azerbaijan-Logo.png" group-title="AZERBAYCAN 📡", Real TV
 http://ru3.hls.gd/ch1543/mono.m3u8?token=gasanov.v2_oF0YxfKmOGskExW2C16G3Cbtp4nx41ShHjpd0h0n9SoS4mP9HiquxkFmN2MQpTxamkO0ivcnf_cl
 #EXTINF: -1 tvg-id="realtv.az" tvg-logo="http://cdn.server-iptv.live/logo/tv/realtv-az.png" group-title="AZERBAYCAN 📡", REAL HD
 http://ru3.hls.gd/ch1543/mono.m3u8?token=gasanov.v2_TtYJq1047irJOcyPi0GXw_aHWshSnxhRAypZa_5Vv_cc--QTZqnKe-kn8SGcGAxsmQ5yGQ6r2Lxq
 #EXTINF:0 tvg-logo="https://i.postimg.cc/SRtzTm4D/channels4-profile-(1).jpg" group-title="AZERBAYCAN 📡",REAL TV ᴴᴰ
-http://185.32.44.154/realtv/index.m3u8
+http://ru3.hls.gd/ch1543/mono.m3u8?token=gasanov.v2_2BghjcxmtvAJFUspry2Rp0zA2tUEv7KxnRkvMqB02dK-RYQ7SWaixBR1_qYyJnISYC3th_nEkMW9
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2020/07/arbtvaz-min.png" group-title="AZERBAYCAN 📡", arb
 http://mfe02.cliptv.az/dash/ARB_SDwdv010056_re.ism/playlist.mpd
 #EXTINF: -1 tvg-id="7368" tvg-logo="https://upload.wikimedia.org/wikipedia/az/8/86/ARB.png" group-title="AZERBAYCAN 📡", Arb HD
@@ -70,7 +70,7 @@ http://ru3.hls.gd/ch1538/mono.m3u8?token=gasanov.v2_JLlHMfD2y_3eEA6joBYUxDLVuovG
 #EXTINF:-1 group-title="AZERBAYCAN 📡" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Space_TV_loqosu_%282021-2023%29.png/250px-Space_TV_loqosu_%282021-2023%29.png",Space TV AZ
 http://ru3.hls.gd/ch1538/mono.m3u8?token=gasanov.v2_5oRODyqoZ4eNjnbl7NcLyUfdldk4WWSDbjP6on0Js9KN6tZ_WdUQFv37asONwPLsamw-ikDsTTsz
 #EXTINF:0 tvg-logo="https://i.postimg.cc/c1Qrztms/In-Shot-20251103-071346014.png" group-title="AZERBAYCAN 📡",SPACE AZ
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+http://ru3.hls.gd/ch1538/mono.m3u8?token=gasanov.v2_ElLXVnIVFBJL_C5s6M95mAOiTfZjxYZ3U1naB_sDeJd45cMS_ViPdTPVgPTjz6Dd0ZLCQv4ZwOLL
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/7YG1Fbst/D-nya-TV-2019-h-h.png" group-title="AZERBAYCAN 📡", Dünya TV Sumqayıt
 http://flussonic.izone.az:80/dunyatv/index.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7YG1Fbst/D-nya-TV-2019-h-h.png" group-title="AZERBAYCAN 📡",DÜNYA TV
@@ -165,7 +165,6 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 https://ztnr.rtve.es/ztnr/6108704.m3u8
 #EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360
 http://195.64.140.147:10024/24
-https://tv.ensonhaber.com/360tv/360tv.m3u8
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=196677&extension=ts&play_token=ZAbwbBjQd1
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/a/WI/13727/Thumbnail.png?v=636948061871631256"group-title="TURKİYE 📡",TV8
@@ -255,7 +254,7 @@ http://ru3.hls.gd/ch1412/mono.m3u8?token=gasanov.v2_w8qpGwZXtbRUwK83Omz78w9q_7OW
 #EXTINF:0 tvg-logo="https://i.postimg.cc/5tGFB0YB/In-Shot-20260111-083605419.png" group-title="TURKİYE 📡",TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF: -1 tvg-id="Tele1.tr" tvg-logo="https://i.ibb.co/4Mhmggc/tele1.png" group-title="TURKİYE 📡", Tele1
-https://tele1-live.ercdn.net/tele1/tele1.m3u8
+http://ru3.hls.gd/ch2486/mono.m3u8?token=gasanov.v2_fKiBdssRNM_m8LpDmNg5-rpImciIUhzBfpqdkuFUlHq4K2hjpswI5oe4ENAMQFNdwxJ56qS8NCr0
 #EXTINF: -1 tvg-logo="http://assets.tvcdn.net/2a1808ad-733e-4223-a8b3-34be18ef21f9.png" group-title="TURKİYE 📡", Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/6/tJ/96832/Thumbnail.png?v=638536021018302048" group-title="TURKİYE 📡",CNBC-e
@@ -285,7 +284,7 @@ http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
 #EXTINF:0 user-agent="Firefox" tvg-id="DMAX" tvg-name="TR: DMAX FHD" tvg-logo="https://i.postimg.cc/VNZq37wg/DMAX-Logo-2016-svg.png" group-title="TURKİYE 📡",DMAX FHD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=197428&extension=ts&play_token=dpgqf1C6KT
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="pervy-kanal-eu"  tvg-logo="https://i.imgur.com/RUSX0rX.png" , Первый канал
-http://mfe02.cliptv.az/dash/Perviy_Kanal_HDhshd6637.ism/playlist.mpd
+http://95.47.155.244:8001/play/a001
 #EXTINF: -1 tvg-chno="1" tvg-logo="https://toplogos.ru/images/logo-perviy-kanal-hd.png1" group-title="РОССИЯ 📡", Первый канал HD
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/204/index.m3u8
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="rossia1"  tvg-logo="http://epg.it999.ru/img2/984.png" ,Россия 1 HD
@@ -1137,7 +1136,7 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=196663&extens
 #EXTINF:0 tvg-id="Xstar-tv-hd-tr" tvg-name="Star TV HD TR" tvg-logo="https://ip-tv.dev/images/ico/star-tv-hd-tr.png" , Star TV Turk
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48851
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/a/WI/13727/Thumbnail.png?v=636948061871631256"group-title="MIX 📡",TV8
-http://46.32.176.50/tv8/index.m3u8
+http://ru3.hls.gd/ch1423/mono.m3u8?token=gasanov.v2_I4e6TzzSFzh-7q7WIF9DtAe1KEl0UzFc7zl6uT8agLphR22pbvLXgSGfv2IMcciZxQEITrYsfZ4A
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg"group-title="MIX 📡", CNBC-E
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF: -1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/TRT_1_HD_kurumsal_logo_%282012-2021%29.png" group-title="MIX 📡", TRT 1 HD
@@ -1205,7 +1204,7 @@ https://str.yodacdn.net/idmantele/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/pXfSw016/hd-logo.png",baku
 http://ru3.hls.gd/ch1695/mono.m3u8?token=gasanov.v2_EuPTS8UTdofTkXYE2JqUrxh3mHAwzrJMoj_4MTXtBiHBxWeCGGhWZWJeHmRwhWpcs48cAhHhxg7D
 #EXTINF: -1 tvg-id="7368" tvg-logo="https://upload.wikimedia.org/wikipedia/az/8/86/ARB.png",arb
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+http://ru3.hls.gd/ch1541/mono.m3u8?token=gasanov.v2_P602yN7rp9aFlsDFRX2PgLkXcpIt9dc-KYQyz-yOjKswGatJSaQz50WJPdqZSWDR6da9_efkc2tG
 #EXTINF:0 tvg-logo="https://i.postimg.cc/cLCZDtGQ/In-Shot-20251005-112521461.png" group-title="MIX 📡",BİZNES TV
 http://str.yodacdn.net/biznestv/tracks-v1a1/mono.ts.m3u8
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/vTmF5SGs/matsh-fytbol-1hd.png" group-title="MIX 📡", CBC Sport
@@ -1397,7 +1396,7 @@ http://46.32.176.50/BridgeTVHD/index.m3u8
 #EXTINF:-1 group-title="IZONE", Муз ТВ
 http://185.46.16.239:8000/Muz_TV
 #EXTINF:-1 group-title="IZONE", Muz TV AZ
-http://46.32.176.50/muztvaz/index.m3u8
+http://ru3.hls.gd/ch1703/mono.m3u8?token=gasanov.v2_ccv75-SA-sN2cJYjSKETXaNQF-FIAHnp86a57fWfdrFcY08ECVyAc-D98aOzJIoJ7E2mn7Bh6-l6
 #EXTINF:-1 group-title="IZONE", RU TV
 http://46.32.176.50/rutv/index.m3u8
 #EXTINF:-1 group-title="IZONE", MCM Top
@@ -1435,7 +1434,7 @@ http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 group-title="IZONE", Nick jr
 https://stream8.cinerama.uz/1501/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="IZONE" tvg-logo="https://i.imgur.com/ZhkZzLf.png",Aspor
-https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
+http://ru3.hls.gd/ch1354/mono.m3u8?token=gasanov.v2_O7U7M8fpA9v1Lpi4qBdB8aRJlLzPho5Z8xOjvMdUtBFdVTfuXOfMBpz_iYSaRpiu_QCqTjeJN4TL
 #EXTINF:0 tvg-logo="https://i.postimg.cc/3xZKmkcd/In-Shot-20260201-173739187.png" group-title="IZONE", TRT spor
 http://ru3.hls.gd/ch1416/mono.m3u8?token=gasanov.v2_y3y5DSQo7dPT0uXY02yOtAI9djQn45E4InHfuhlf-PHwDjDf3IRbUVnRY_mlwZ3TjQSwSri6S8Xt
 #EXTINF:-1 group-title="IZONE", TRT haber
@@ -1447,7 +1446,7 @@ http://ru3.hls.gd/ch1412/mono.m3u8?token=gasanov.v2__GdMcBcdJFBXXNoEWl-ZnXMELRje
 #EXTINF:-1 group-title="IZONE", TRT 1
 http://ru3.hls.gd/ch1419/mono.m3u8?token=gasanov.v2_NqtVD49dEYl-thDg54nKcF1NU_ojue1P3kJM9HipgaQLIMY0O837gCdewGknweMnwdaJU1SOSgaK
 #EXTINF:-1 group-title="IZONE", Haber global
-http://46.32.176.50/haberglobal/index.m3u8
+http://ru3.hls.gd/ch1386/mono.m3u8?token=gasanov.v2_PyRznR4Ck3jrzc4J3Kgmcq80KYOuYOIq4wn4MZfx3PRTq0YnrLr35NwztycB42TUcbZrJdXMNEHB
 #EXTINF:-1 group-title="IZONE", AzTV
 http://46.32.176.50/aztvp/index.m3u8
 #EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="İNT 📡",MTV Lebanon
