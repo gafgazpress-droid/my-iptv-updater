@@ -112,7 +112,7 @@ http://ru3.hls.gd/ch1532/mono.m3u8?token=gasanov.v2_wLJQ7LWLb3XQs03Rc9dJmNAaTJd4
 #EXTINF:-1 group-title="AZERBAYCAN 📡" tvg-logo="https://i.imgur.com/dSg7KUK.png",ARB Gunes
 http://ru3.hls.gd/ch1532/mono.m3u8?token=gasanov.v2_BEs-dgin_BhZChQHrXk0AghhfE4t49hMUtLNHFDnrAt8QIUbsTgzoRRjOeXFcmmkn9jxGvOzscQn
 #EXTINF: -1 tvg-id="TRT1.tr" tvg-logo="https://i.ibb.co/d6c87Km/trt122.png" group-title="TURKİYE 📡", TRT 1
-http://89.187.191.41/TRT-1-HD-TR/video.m3u8
+http://ru3.hls.gd/ch1419/mono.m3u8?token=gasanov.v2_VHOenfqd8iOfv08XFyN6zuu1Ujr8dABaPMIWGDkMuzwQyrEJHDMZc2SrMAmNvrGKADhms1uy9tv4
 #EXTINF: -1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/TRT_eski_logo_%281990-2001%29.png" group-title="TURKİYE 📡", TRT
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF: -1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/TRT_1_HD_kurumsal_logo_%282012-2021%29.png" group-title="TURKİYE 📡", TRT 1 HD
@@ -328,7 +328,7 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-logo="https://iptvx.one/picons/neizvestnaya-rosia.png" group-title="РОССИЯ 📡",Неизвестная Россия HD
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/16087/index.m3u8
 #EXTINF:-1 tvg-id="79" tvg-name="СТС" tvg-logo="https://iptvx.one/picons/sts.png" group-title="РОССИЯ 📡",СТС
-http://213.91.179.28:8000/play/a05u
+http://95.47.155.244:8001/play/a013
 #EXTINF:0 tvg-id="377" tvg-logo="http://tv.kubtel.ru/tv_icon/stsHD.png" group-title="РОССИЯ 📡",СТС HD
 http://85.117.61.84/sts/index.m3u8
 #EXTINF:-1 group-title="РОССИЯ 📡" tvg-logo="https://iptvx.one/picons/sts-love.png",СТС Love
@@ -536,7 +536,7 @@ https://biraz.6781237.xyz/checklist/androstreamlivees1.m3u8
 #EXTINF:0 tvg-logo="https://yt3.ggpht.com/CTYNXpw6_5CzpZbDDVMUIUsn3KwlbPGBW2w2x0Glgftvwj2YpHnCN5Wt2aDbv76eBjn-NqIKqg" group-title="CONNECT SPOR",EUROSPORT 2(biraz)
 https://biraz.6781237.xyz/checklist/androstreamlivees2.m3u8
 #EXTINF:-1 tvg-id="androstreamlivecbcs" tvg-name="Cbc Sport" group-title="FUTBOL ⚽",CBC Sport
-http://185.32.44.154/cbcsporthd/index.m3u8
+http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_ST0WRmwh9ehrLMlEP3xVMsbXi25lVulis3oem53R6J_Ye2iXXuu2QLV7zn359DduvxAwiLukc2T3
 #EXTINF:0 tvg-logo="https://i.postimg.cc/sfBzJqXY/In-Shot-20260413-175230360.png" group-title="FUTBOL ⚽",TVNET SPORT
 http://ru3.hls.gd/ch1693/mono.m3u8?token=gasanov.v2_ecu2MFVXuGztsBf-cHdiuUrMo6GBvjOZybfFiRoGl7sySXvXix2DCWTESAW_xEprDBaThc01c9cp
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="http://epg.one/img2/2541.png",Беларусь 5 HD
@@ -1174,15 +1174,15 @@ https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0Q12yXPJ/M-d-niyy-t-TV-loqo.png", mədəniyyət
 http://str.yodacdn.net/medeniyyettele/index.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/3wvx7Q5T/ITV-Azerbaijan-Logo.png", ictimai
-https://live.itv.az/itv.m3u8
+http://ru3.hls.gd/ch1535/mono.m3u8?token=gasanov.v2_WEc78axMwjQ8em0-A6ZE3qXnungYKDOjRRGogfC_NnRbxo_XqQlDscWmXMsMqqJqLAkwsEeoTV12
 #EXTINF:0 tvg-logo="https://i.postimg.cc/sg126ZT1/a.png",aztv
 http://str.yodacdn.net/azertv/video.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png",muz tv
 http://ru3.hls.gd/ch1703/mono.m3u8?token=gasanov.v2_WmCpf5pdguMKpTIZcdTvnsj9Y9tmcCfFj7DidQFFrClW5oqlm_6hW8Zsri_ZtrJ3oB8vQ1n6c6j9
 #EXTINF:0 tvg-logo="https://i.postimg.cc/c1Qrztms/In-Shot-20251103-071346014.png",space
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+http://ru3.hls.gd/ch1538/mono.m3u8?token=gasanov.v2_oCk4zVI0J3ZqrGD1NtYXYVBXTS1wXXH1fdeoFQYwiU85v5PLPfhBOsdElQitFXkqMABrJAr0i9DL
 #EXTINF:0 tvg-logo="https://i.postimg.cc/KcNLCBD5/Real-TV-Azerbaijan-Logo.png",real
-http://str2.yodacdn.net/real/playlist.m3u8
+http://ru3.hls.gd/ch1543/mono.m3u8?token=gasanov.v2_V7CzaDREau2I-xykzzAduklSrk6hbi8iwc1-fqGLphJsxOCIecNQwxWwCg37U7NhLlIKJoh-BsoF
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7YG1Fbst/D-nya-TV-2019-h-h.png", dünya
 https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/dunya-tv.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/cCPh2BsY/Kanal-S-2022.png",kanal s
@@ -1200,7 +1200,7 @@ https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-
 #EXTINF:0 tvg-logo="https://i.postimg.cc/3w4FTNxx/CBC-Sport-TV-loqo.png",cbc sport
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49430
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7LfmZXmD/dman-TV-logo.png",idman
-https://str.yodacdn.net/idmantele/tracks-v1a1/mono.ts.m3u8
+http://ru3.hls.gd/ch1536/mono.m3u8?token=gasanov.v2_BNZyy_60ANSnktD9LIZIMnpEclDBZAFjASCZcxt922kmXJvhHA7biO3tsEXJ7DBuAD6a5Q7TI5sn
 #EXTINF:0 tvg-logo="https://i.postimg.cc/pXfSw016/hd-logo.png",baku
 http://ru3.hls.gd/ch1695/mono.m3u8?token=gasanov.v2_EuPTS8UTdofTkXYE2JqUrxh3mHAwzrJMoj_4MTXtBiHBxWeCGGhWZWJeHmRwhWpcs48cAhHhxg7D
 #EXTINF: -1 tvg-id="7368" tvg-logo="https://upload.wikimedia.org/wikipedia/az/8/86/ARB.png",arb
@@ -1290,7 +1290,7 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031909&exten
 #EXTINF:-1 group-title="IZONE", TV 1000 Action
 http://46.32.176.50/tv1000action/index.m3u8
 #EXTINF:-1 group-title="IZONE", Иллюзион+
-http://van8dcdi.megogo.xyz/iptv/ZD45AZ38T7NGUT/2038/index.m3u8
+http://195.64.140.147:10090/90
 #EXTINF:-1 group-title="IZONE", Русский Иллюзион
 http://195.64.140.147:10093/93
 #EXTINF:-1 group-title="IZONE", Еврокино
@@ -1332,7 +1332,7 @@ http://85.117.61.84/rusroman/index.m3u8
 #EXTINF:-1 group-title="IZONE", Кинохит
 http://mfe01.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
 #EXTINF:-1 group-title="IZONE", Киносерия HD
-http://mfe01.cliptv.az:80/dash/Kinoseriya_SDkukuku6.ism/playlist.mpd
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="IZONE", Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="IZONE", Киносемья HD
@@ -1356,7 +1356,7 @@ http://85.117.61.97:8000/play/a013/index.m3u8
 #EXTINF:-1 group-title="IZONE", Amedia Premium HD
 http://195.64.140.147:10062/62
 #EXTINF:-1 group-title="IZONE", Любимое Кино
-http://213.91.179.28:8000/play/a0af
+http://195.64.140.147:10091/91
 #EXTINF:-1 group-title="IZONE", Сапфир
 http://195.64.140.147:10056/56
 #EXTINF:-1 group-title="IZONE", Кинеко
@@ -1416,7 +1416,7 @@ http://46.32.176.50/bobertv/index.m3u8
 #EXTINF:-1 group-title="IZONE", Солнце
 http://195.64.140.147:10027/27
 #EXTINF:-1 group-title="IZONE", Суббота
-http://185.76.10.53:8080/srv5/super/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+http://195.64.140.147:10041/41
 #EXTINF:-1 group-title="IZONE", Детский Мир HD
 http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/543/index.m3u8
 #EXTINF:-1 group-title="IZONE", Мама
