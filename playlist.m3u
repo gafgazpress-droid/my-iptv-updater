@@ -165,6 +165,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 https://ztnr.rtve.es/ztnr/6108704.m3u8
 #EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360
 http://195.64.140.147:10024/24
+https://tv.ensonhaber.com/360tv/360tv.m3u8
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=196677&extension=ts&play_token=ZAbwbBjQd1
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/a/WI/13727/Thumbnail.png?v=636948061871631256"group-title="TURKİYE 📡",TV8
