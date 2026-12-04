@@ -1,4 +1,7 @@
-name: IPTV Auto Updater
+concurrency:
+  group: update-playlist-main
+  cancel-in-progress: false
+  name: IPTV Auto Updater
 
 on:
   schedule:
