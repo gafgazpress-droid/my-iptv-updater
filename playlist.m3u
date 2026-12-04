@@ -164,7 +164,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.postimg.cc/L8CKzZLG/20090807145306-Kanal-24.png" group-title="TURKİYE 📡", 24 tv
 https://ztnr.rtve.es/ztnr/6108704.m3u8
 #EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360
-http://195.64.140.147:10024/24
+https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=m0fN8oHr1Otr76Sdmi8iTA&e=2096328405&scheme=https
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=196677&extension=ts&play_token=ZAbwbBjQd1
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/a/WI/13727/Thumbnail.png?v=636948061871631256"group-title="TURKİYE 📡",TV8
@@ -328,7 +328,7 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-logo="https://iptvx.one/picons/neizvestnaya-rosia.png" group-title="РОССИЯ 📡",Неизвестная Россия HD
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/16087/index.m3u8
 #EXTINF:-1 tvg-id="79" tvg-name="СТС" tvg-logo="https://iptvx.one/picons/sts.png" group-title="РОССИЯ 📡",СТС
-http://95.47.155.244:8001/play/a013
+http://213.91.179.28:8000/play/a05u
 #EXTINF:0 tvg-id="377" tvg-logo="http://tv.kubtel.ru/tv_icon/stsHD.png" group-title="РОССИЯ 📡",СТС HD
 http://85.117.61.84/sts/index.m3u8
 #EXTINF:-1 group-title="РОССИЯ 📡" tvg-logo="https://iptvx.one/picons/sts-love.png",СТС Love
@@ -360,7 +360,7 @@ https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
 #EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://iptvx.one/picons/moskva-24.png" group-title="РОССИЯ 📡" ,Москва 24
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/523/index.m3u8
 #EXTINF:-1 group-title="РОССИЯ 📡" tvg-logo="../Channel/Logo/ТНТ.png",ТНТ
-http://195.64.140.147:10020/9920
+http://95.47.155.244:8001/play/a019
 #EXTINF:0 tvg-id="373" tvg-logo="http://tv.kubtel.ru/tv_icon/tntHD.png" group-title="РОССИЯ 📡",ТНТ HD
 https://streaming.thestream.cyou/live/38.m3u8
 #EXTINF:0 tvg-id="32" tvg-logo="http://tv.kubtel.ru/tv_icon/tnt-4.png" group-title="РОССИЯ 📡",ТНТ4 HD
@@ -406,7 +406,7 @@ https://cdn8.1internet.tv/dash-live3/streams/sport-1/sport-1.mpd
 #EXTINF:0 tvg-id="45" tvg-logo="http://tv.kubtel.ru/tv_icon/FONMUSIC.png" group-title="РОССИЯ 📡",FON MUSIC
 http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/9178/index.m3u
 #EXTINF:0 tvg-id="20" tvg-logo="http://tv.kubtel.ru/tv_icon/muz.png" group-title="РОССИЯ 📡",Муз ТВ HD
-http://195.64.140.147:10017/17
+https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
 #EXTINF: -1 tvg-id="iptvxone:cnn" tvg-name="iptvxone:cnn" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/25/CGTN.png" group-title="РОССИЯ 📡", CGTN Русский HD
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/9223/index.m3u8
 #EXTINF: -1 tvg-id="iptvxone:cnn" tvg-name="iptvxone:cnn" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/6/61/%D0%A2%D0%BE%D0%BB%D0%BA_%28%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9%29.png/revision/latest/scale-to-width-down/250?cb=20190425093656&path-prefix=ru" group-title="РОССИЯ 📡",Толк ТВ
@@ -470,11 +470,11 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5
 #EXTINF:-1 group-title="MDB 📡" tvg-id="pervy-kanal-eurasia-kz" tvg-logo="https://oktv.uz/Channels/ch_2143.png" audio-track="rus", Первый канал Евразия
 http://37.46.49.14:18010/play/a08p/index.m3u8
 #EXTINF:0 tvg-id="421" tvg-logo="http://tv.kubtel.ru/tv_icon/1TVHD.png" group-title="MDB 📡",Первый Канал HD
-http://195.64.140.147:10001/991
+http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1 group-title="MDB 📡",Россия 1 HD
 http://185.46.16.239:8000/Rossiya_1
 #EXTINF:-1 group-title="MDB 📡",Россия 24 HD
-http://195.64.140.147:10007/997
+http://185.46.16.239:8000/Rossiya_24
 #EXTINF:0 tvg-id="375" tvg-logo="http://tv.kubtel.ru/tv_icon/ntvHD.png" group-title="MDB 📡",НТВ HD
 http://185.76.10.53:8080/srv5/ntv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:0 tvg-id="Xtnt4" tvg-name="ТНТ4" tvg-logo="https://ip-tv.dev/epg/icon/tnt4.png" tvg-rec="5" timeshift="5" group-title="MDB 📡",ТНТ4
@@ -674,7 +674,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/828/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-logo="https://i.ibb.co/KVMYb9t/ibn-A2mq-B-400x400.jpg" group-title="NEWS 📡",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF: -1 tvg-logo="https://graph.facebook.com/es.euronews/picture?width=200&height=200" group-title="NEWS 📡", EURONEWS
-http://195.64.140.147:10183/183
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1  group-title="NEWS 📡"  tvg-logo="https://play-lh.googleusercontent.com/641HH_2fGFukrNZigSrRN7dvz0K2ZxTkyM124C5MGACPXga19mTHz_2XXXI7w_UdJGs=w240-h480" ,AfricaNews
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/4NTT5vbg/ei-1791531500225-removebg-preview.png" group-title="NEWS 📡", Al Jazeera International
@@ -694,7 +694,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="RT.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/512px-Russia-today-logo.svg.png" tvg-name="Russia Today" group-title="NEWS 📡", RUSSİA TODAY
 http://rt-glb.rttv.com/live/rtnews/playlist_4500Kb.m3u8
 #EXTINF: -1 tvg-id="Izvestia.ru" tvg-name="Известия" tvg-logo="https://m3u-editor.com/storage/channel-logos/1e9e8fb0-8fac-11ee-95f4-ffea32454bdf/5731382/1004779254.png" group-title="NEWS 📡",Известия HD
-http://195.64.140.147:10185/185
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="NEWS 📡"  tvg-id="no_epg_news"  tvg-logo="https://i.postimg.cc/cC0PtfML/image.png" ,ТАСС ᴴᴰ
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://i.ibb.co/nP9xpck/trtw.png" group-title="NEWS 📡", TRT World ᴴᴰ
@@ -872,7 +872,7 @@ http://158.101.222.193:88/georgia_play.php?id=setanta_sports_3
 #EXTINF:0,МАТЧ! ПРЕМЬЕР HD
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:0,МАТЧ! ПРЕМЬЕР
-http://195.64.140.147:10103/99103
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2250.png",Матч! Премьер
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/531/index.m3u8
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2250.png",Матч! Премьер orig
@@ -1018,23 +1018,23 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/5050/index.m3u8
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2782.png",Футбол orig
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9251/index.m3u8
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2782.png",Футбол fhd
-http://195.64.140.147:10107/107
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/5050/index.m3u8
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://peers.tv/data/illustrations/ills/2015/10/08/55753/55753431.png",Первый канал
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://peers.tv/data/illustrations/ills/2020/04/01/198300/198300771.png",Телеканал "Россия"
 http://vipl.one/hls/ksciajdb7h/2.m3u8
 #EXTINF:-1 group-title="MIX 📡",Матч! ТВ
-http://195.64.140.147:10003/993
+http://31.131.141.195:8000/play/1030/index.m3u8
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://peers.tv/data/illustrations/ills/2016/05/30/70554/70554232.png",Телекомпания НТВ
 http://vipl.one/hls/ksciajdb7h/4.m3u8
 #EXTINF:-1 group-title="MIX 📡",Пятый канал
-http://195.64.140.147:10005/995
+http://31.131.141.195:8000/play/1050/index.m3u8
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://peers.tv/data/illustrations/ills/2020/04/01/198300/198300803.png",Телеканал "Россия - Культура"
 http://vipl.one/hls/ksciajdb7h/6.m3u8
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://peers.tv/data/illustrations/ills/2020/04/01/198300/198300790.png","Россия-24"
 http://31.131.141.195:8000/play/1070/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",ОТР
-http://195.64.140.147:10009/999
+http://185.46.16.239:8000/OTR
 #EXTINF:-1 group-title="MIX 📡",ТВ Центр
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 #EXTINF:0 tvg-id="11" tvg-logo="http://tv.kubtel.ru/tv_icon/ren-tv.png" group-title="MIX 📡",РЕН ТВ
@@ -1048,27 +1048,27 @@ http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m
 #EXTINF:0 tvg-id="16" tvg-logo="http://tv.kubtel.ru/tv_icon/pyatnitsa.png" group-title="MIX 📡",Пятница
 http://85.117.61.84/piatnica/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",Звезда
-http://195.64.140.147:10016/9916
+http://31.131.141.195:8000/play/2070/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",Мир
-http://195.64.140.147:10019/19
+http://95.47.155.244:8001/play/a018
 #EXTINF:-1 group-title="MIX 📡",ТНТ
 http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="MIX 📡",Муз ТВ
 http://31.131.141.195:8000/play/2100/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",Ю
-http://195.64.140.147:10021/9921
+http://185.46.16.239:8000/YU_TV
 #EXTINF:-1 group-title="MIX 📡",Ностальгия
 http://mfe02.cliptv.az/dash/Nostalgiya_SDhdj020060.ism/playlist.mpd
 #EXTINF:0, АВТО Плюс
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/151/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",История
-http://195.64.140.147:10156/156
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/111/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",Дикий
-http://195.64.140.147:10139/139
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/847/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",Наука 2.0
 http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 group-title="MIX 📡",RTG TV
-http://195.64.140.147:10159/159
+http://176.113.48.221:8986/104
 #EXTINF:-1 group-title="MIX 📡",Amedia 1
 https://tva.in.ua/live/bcuaction-token=iptv.org.ua-key.m3u8
 #EXTINF:-1 group-title="MIX 📡",BCU Kinorating HD
@@ -1100,11 +1100,11 @@ http://185.46.16.239:8000/Soyuz
 #EXTINF:-1 group-title="MIX 📡",Совершенно секретно
 http://hls127.freeott.top:8080/Sovershenno_Sekretno/mono.m3u8
 #EXTINF:-1 group-title="MIX 📡",СТС Kids
-http://195.64.140.147:10129/129
+https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 group-title="MIX 📡", Da Vinci
-http://195.64.140.147:10154/154
+http://ru3.hls.gd/ch2480/mono.m3u8?token=gasanov.v2_SkrEBnj2VR1dagE_57O2VpXJNwd96tf3qIVP0EWzT0ME5e3eAV4nXLX6XMulPFtynI6slQruQ6RC
 #EXTINF:-1 group-title="MIX 📡",Бобёр
-http://195.64.140.147:10163/163
+http://176.113.48.221:8986/39
 #EXTINF:-1 group-title="MIX 📡",Bolt
 http://hls127.freeott.top:8080/Bolt/mono.m3u8
 #EXTINF:-1 group-title="MIX 📡",BRIDGE TV
@@ -1152,7 +1152,7 @@ http://ru3.hls.gd/ch1351/mono.m3u8?token=gasanov.v2_u9jeOcWXI4NgHDbgVw1Zv-8C4pPf
 #EXTINF: -1 tvg-id="PowerTV.tr" tvg-logo="https://i.ibb.co/s9gLmqv/cgtnch.png" group-title="MIX 📡", CGTN TURK
 https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Z1vHy41/tlc.png" group-title="MIX 📡", TLC TR
-http://195.64.140.147:10137/137
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ujuCoaoxxWomFzL6Q-6-Nw&e=2096328344&scheme=https
 #EXTINF:0 user-agent="Firefox" tvg-id="DMAX" tvg-name="TR: DMAX FHD" tvg-logo="http://logo.multicms.info/tvlogo/dmax.png" group-title="MIX 📡",TR: DMAX FHD
 http://ru3.hls.gd/ch1378/mono.m3u8?token=gasanov.v2_BGihmf-LaZyd52tTFxbFJ5AAHdFp0ykF-53Sp0gtZ6yM1lzbitLBJ0xBAO4Y-oQU8es9bjR4YW8t
 #EXTINF:0 tvg-logo="https://i.postimg.cc/PxH8NQjN/Atv-logo-2010-svg.png" group-title="MIX 📡", ATV turk
@@ -1208,17 +1208,17 @@ http://ru3.hls.gd/ch1541/mono.m3u8?token=gasanov.v2_P602yN7rp9aFlsDFRX2PgLkXcpIt
 #EXTINF:0 tvg-logo="https://i.postimg.cc/cLCZDtGQ/In-Shot-20251005-112521461.png" group-title="MIX 📡",BİZNES TV
 http://str.yodacdn.net/biznestv/tracks-v1a1/mono.ts.m3u8
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/vTmF5SGs/matsh-fytbol-1hd.png" group-title="MIX 📡", CBC Sport
-https://netsporlist.koprulu2.workers.dev/?id=androstreamlivecbcs.m3u8
+http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_tsXdCHFasNwfu51Hb262ZLIrtm-B1lny-UNDbYlk1b4KvWEJ3VxbJ-IJgPufPF9rwbC2B1hZqwpz
 #EXTINF:-1 group-title="MIX 📡" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/IMG_0473.JPG",ANS TV
 http://tchaikovsky.af-stream.com:8080/s/2q8gablk/okko-sport2-hd/video.m3u8
 #EXTINF:-1 group-title="IZONE", Первый HD
 http://tv.ttk.mx:9093
 #EXTINF:-1 group-title="IZONE", Россия 1
-http://195.64.140.147:10002/992
+http://95.47.155.244:8001/play/a002
 #EXTINF:-1 group-title="IZONE", Россия 1 HD
 http://31.131.141.195:8000/play/1020/index.m3u8
 #EXTINF:-1 group-title="IZONE", Россия К
-http://195.64.140.147:10006/996
+http://31.131.141.195:8000/play/1060/index.m3u8
 #EXTINF:-1 group-title="IZONE", ТНТ 4
 https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
 #EXTINF:-1 group-title="IZONE", НТВ
@@ -1230,13 +1230,13 @@ https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="IZONE", Домашние Животные
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="IZONE", Поехали!
-http://195.64.140.147:10168/168
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/135/index.m3u8
 #EXTINF:-1 group-title="IZONE", Телекафе
-http://195.64.140.147:10026/26
+http://176.113.48.221:8986/62
 #EXTINF:-1 group-title="IZONE", Живая Планета
 http://185.46.16.239:8000/Zhivaya_Planeta
 #EXTINF:-1 group-title="IZONE", Авто24
-http://195.64.140.147:10118/118
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 #EXTINF:-1 group-title="IZONE", Авто Плюс
 http://91.205.196.7:8000/play/a026
 #EXTINF:-1 group-title="IZONE", Наука
@@ -1248,13 +1248,13 @@ http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/20036/index.m3u8
 #EXTINF:-1 group-title="IZONE", Animal Planet
 http://91.205.196.7:8000/play/a029
 #EXTINF:-1 group-title="IZONE", Animal Planet HD
-http://195.64.140.147:10032/32
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031932&extension=ts&play_token=AMd3SLPoDz
 #EXTINF:-1 group-title="IZONE", Viasat explore
-http://195.64.140.147:10144/144
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 group-title="IZONE", Viasat history
-http://195.64.140.147:10145/145
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 group-title="IZONE", Viasat Nature
-http://195.64.140.147:10146/146
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031925&extension=ts&play_token=aP74gu9rs0
 #EXTINF:-1 group-title="IZONE", Viasat Nature HD
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 group-title="IZONE", Дикий
@@ -1272,27 +1272,27 @@ https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="IZONE", Discovery Channel
 http://91.205.196.7:8000/play/a023
 #EXTINF:-1 group-title="IZONE", Discovery Channel HD
-http://195.64.140.147:10151/151
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=UZNePHfivbNyjWQvP4_yag&e=2096328344&scheme=https
 #EXTINF:-1 group-title="IZONE", National Geographic
 http://91.205.196.7:8000/play/a024
 #EXTINF:-1 group-title="IZONE", National Geographic HD
-http://195.64.140.147:10153/153
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=IGuQ050WEyRWx2l3Hm6YLg&e=2096328344&scheme=https
 #EXTINF:-1 group-title="IZONE", Живи
-http://195.64.140.147:10178/178
+http://176.113.48.221:8986/55
 #EXTINF:-1 group-title="IZONE", История
 http://185.46.16.239:8000/Istoriya
 #EXTINF:-1 group-title="IZONE", Зоопарк
 http://85.117.61.84/zoo/index.m3u8
 #EXTINF:-1 group-title="IZONE", Кто есть кто
-http://195.64.140.147:10165/165
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/2042/index.m3u8
 #EXTINF:-1 group-title="IZONE", TV 1000
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031909&extension=ts&play_token=o9k4SCK0Ee
 #EXTINF:-1 group-title="IZONE", TV 1000 Action
 http://46.32.176.50/tv1000action/index.m3u8
 #EXTINF:-1 group-title="IZONE", Иллюзион+
-http://195.64.140.147:10090/90
+http://van8dcdi.megogo.xyz/iptv/ZD45AZ38T7NGUT/2038/index.m3u8
 #EXTINF:-1 group-title="IZONE", Русский Иллюзион
-http://195.64.140.147:10093/93
+http://185.46.16.239:8000/Russkiy_Illyuzion
 #EXTINF:-1 group-title="IZONE", Еврокино
 http://91.205.196.7:8000/play/a02o
 #EXTINF:-1 group-title="IZONE", Мир сериала
@@ -1322,11 +1322,11 @@ http://85.117.61.97:8000/play/a04p/index.m3u8
 #EXTINF:-1 group-title="IZONE", TV XXI
 http://tv.ttk.mx:9067
 #EXTINF:-1 group-title="IZONE", Plan B
-http://195.64.140.147:10082/82
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/19249/index.m3u8
 #EXTINF:-1 group-title="IZONE", Время
 http://45.11.139.43:8555/vremya/index.m3u8
 #EXTINF:-1 group-title="IZONE", Русский Детектив
-http://195.64.140.147:10077/77
+http://176.113.48.221:8986/45
 #EXTINF:-1 group-title="IZONE", Русский Роман
 http://85.117.61.84/rusroman/index.m3u8
 #EXTINF:-1 group-title="IZONE", Кинохит
@@ -1344,9 +1344,9 @@ http://mfe01.cliptv.az:80/dash/Indiyskoe_Kino_SDfdghj4.ism/playlist.mpd
 #EXTINF:-1 group-title="IZONE", Киносвидание
 http://mfe02.cliptv.az:80/dash/Kinosvidaniye_SDdho39d.ism/playlist.mpd
 #EXTINF:-1 group-title="IZONE", Родное Кино
-http://195.64.140.147:10052/52
+http://176.113.48.221:8986/33
 #EXTINF:-1 group-title="IZONE", Amedia 1
-http://195.64.140.147:10059/59
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031869&extension=ts&play_token=SsrpITpd9e
 #EXTINF:-1 group-title="IZONE", Amedia 2
 http://85.117.61.84/amedia2/index.m3u8
 #EXTINF:-1 group-title="IZONE", Amedia Hit
@@ -1354,11 +1354,11 @@ https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="IZONE", Amedia Premium
 http://85.117.61.97:8000/play/a013/index.m3u8
 #EXTINF:-1 group-title="IZONE", Amedia Premium HD
-http://195.64.140.147:10062/62
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=1031871&extension=ts&play_token=2gMMlTgudL
 #EXTINF:-1 group-title="IZONE", Любимое Кино
-http://195.64.140.147:10091/91
+http://213.91.179.28:8000/play/a0af
 #EXTINF:-1 group-title="IZONE", Сапфир
-http://195.64.140.147:10056/56
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/553/index.m3u8
 #EXTINF:-1 group-title="IZONE", Кинеко
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 group-title="IZONE", ТВ3
@@ -1366,7 +1366,7 @@ http://91.205.196.7:8000/play/a02p
 #EXTINF:-1 group-title="IZONE", Че
 http://5.188.221.43:8080/play/che
 #EXTINF:-1 group-title="IZONE", Звезда
-http://195.64.140.147:10155/155
+http://185.46.16.239:8000/Zvezda
 #EXTINF:-1 group-title="IZONE", ОТР
 http://31.131.141.195:8000/play/1090/index.m3u8
 #EXTINF:-1 group-title="IZONE", Euronews
@@ -1376,11 +1376,11 @@ http://46.32.176.50/rtrplaneta/index.m3u8
 #EXTINF:-1 group-title="IZONE", ТВЦ
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="IZONE", Домашний
-http://195.64.140.147:10018/18
+http://95.47.155.244:8001/play/a014
 #EXTINF:-1 group-title="IZONE", Мир
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
 #EXTINF:-1 group-title="IZONE", Мир 24
-http://195.64.140.147:10187/187
+https://flussonic.mkpnet.ru/tv-d76fe26181666459/video.m3u8
 #EXTINF:-1 group-title="IZONE", РБК
 http://5.188.221.43:8080/play/rbc_spb
 #EXTINF:-1 group-title="IZONE", CBC
@@ -1408,19 +1408,19 @@ http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/102/index.m3u8
 #EXTINF:-1 group-title="IZONE", Шансон ТВ
 http://185.46.48.18:80/shanson/mono.m3u8
 #EXTINF:-1 group-title="IZONE", Музыка Первого
-http://195.64.140.147:10196/196
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/155/index.m3u8
 #EXTINF:-1 group-title="IZONE", Уникум
-http://195.64.140.147:10131/131
+http://185.46.16.239:8000/Detskiy
 #EXTINF:-1 group-title="IZONE", Бобер
 http://46.32.176.50/bobertv/index.m3u8
 #EXTINF:-1 group-title="IZONE", Солнце
-http://195.64.140.147:10027/27
+http://185.46.16.239:8000/Disney_Channel
 #EXTINF:-1 group-title="IZONE", Суббота
-http://195.64.140.147:10041/41
+http://185.76.10.53:8080/srv5/super/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="IZONE", Детский Мир HD
 http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/543/index.m3u8
 #EXTINF:-1 group-title="IZONE", Мама
-http://195.64.140.147:10127/127
+http://2585f967.ottolok.net/iptv/7PAHZWAPLAVFE3FEYGQSKL9C/704/index.m3u8
 #EXTINF:-1 group-title="IZONE", Мульт
 http://85.117.61.97:8000/play/a01r/index.m3u8
 #EXTINF:-1 group-title="IZONE", Мульт HD
@@ -1428,7 +1428,7 @@ http://85.117.61.84/mult/index.m3u8
 #EXTINF:-1 group-title="IZONE", 2x2
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 group-title="IZONE", Ani
-http://195.64.140.147:10133/133
+http://185.46.16.239:8000/Ani
 #EXTINF:-1 group-title="IZONE", Карусель
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 group-title="IZONE", Nick jr
