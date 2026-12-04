@@ -1,43 +1,33 @@
-concurrency:
-  group: update-playlist-main
-  cancel-in-progress: false
-  name: IPTV Auto Updater
+name: Update M3U Playlist
 
 on:
   schedule:
-    - cron: '0 */4 * * *' # Hər 4 saatdan bir avtomatik işləyir
-  workflow_dispatch: # İstədiyiniz vaxt əl ilə də işə sala bilərsiniz
+    - cron: "0 */6 * * *" # Hər 6 saatdan bir (UTC)
+  workflow_dispatch: # GitHub-dan əl ilə dərhal başlatmaq üçün
 
 permissions:
   contents: write
 
 jobs:
-  update-playlist:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Reponu yüklə
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Python qur
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.12"
 
-      - name: Kitabxananı yüklə
-        run: pip install requests
+      - name: Build combined M3U playlist
+        run: python scripts/build_m3u.py
 
-      - name: Skripti işə sal
-        run: python updater.py
-
-      - name: Dəyişiklikləri yadda saxla
+      - name: Commit and push changes
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add playlist.m3u
-          git diff --quiet && git diff --staged --quiet || (git commit -m "İşləməyən kanallar yeniləndi" && git config --local user.email "action@github.com"
-git config --local user.name "GitHub Action"
-git add .
-git commit -m "İşləməyən kanallar yeniləndi" || true
-git pull --rebase origin main
-git push origin main
-git push)
+          git diff --staged --quiet || git commit -m "Update playlist.m3u"
+          git push
+
